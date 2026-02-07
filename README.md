@@ -2,6 +2,20 @@
 <h3 align="center">A 2nd year CS Major interested in Fullstack</h3>
 <h6 align="center">I’m currently working on **getting an intern** :)</h6>
 
+I enjoy building projects that go beyond demos and understanding how software behaves under real-world constraints.
+
+### Currently
+
+- CS student at SFU
+- Backend-focused, exploring systems and performance
+- Building full-stack and AI-powered projects
+
+### Interests
+
+- Fullstack development
+- Automation & developer tools
+- Applied AI in real products
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/jameshoang06" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jameshoang06" height="30" width="40" /></a>
